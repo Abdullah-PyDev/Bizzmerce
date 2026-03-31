@@ -1,0 +1,56 @@
+@import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Noto+Nastaliq+Urdu:wght@400;700&display=swap');
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-urdu: "Noto Nastaliq Urdu", serif;
+  
+  --color-lavender: #E6E6FA;
+  --color-charcoal: #1A1A1A;
+  --color-soft-white: #FFFFFF;
+  --color-gold: #D4AF37;
+  
+  --radius-xl: 1.5rem;
+  --radius-2xl: 2rem;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  
+  body {
+    @apply bg-soft-white text-charcoal font-sans antialiased transition-colors duration-300;
+  }
+  
+  [dir="rtl"] {
+    @apply font-urdu;
+  }
+}
+
+.glass {
+  @apply bg-white/40 backdrop-blur-md border border-white/20 shadow-xl;
+}
+
+.glass-dark {
+  @apply bg-charcoal/80 backdrop-blur-lg border border-white/10 shadow-2xl;
+}
+
+.gradient-text {
+  @apply bg-clip-text text-transparent bg-gradient-to-r from-charcoal via-charcoal/80 to-charcoal/60;
+}
+
+.lavender-glow {
+  background: radial-gradient(circle at 50% 50%, rgba(230, 230, 250, 0.5) 0%, transparent 70%);
+}
+
+/* Custom scrollbar for premium feel */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  @apply bg-soft-white;
+}
+::-webkit-scrollbar-thumb {
+  @apply bg-charcoal/10 rounded-full hover:bg-charcoal/20 transition-colors;
+}
