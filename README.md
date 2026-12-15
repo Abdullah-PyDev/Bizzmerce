@@ -1,20 +1,56 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
-</div>
+# Bizzmerce
 
-# Run and deploy your AI Studio app
+A landing page for an all-in-one e-commerce SaaS idea aimed at sellers in Pakistan, with an interactive dashboard preview and English/Urdu support.
 
-This contains everything you need to run your app locally.
+**[Live demo](https://bizzmerce.vercel.app)**
 
-View your app in AI Studio: https://ai.studio/apps/e8bf7248-e855-4015-985c-3812e5b5f8b3
+> **Project status:** this is a front-end prototype. There is no backend yet, the signup form does not save any data, and the dashboard is a preview.
 
-## Run Locally
+## Features
 
-**Prerequisites:**  Node.js
+- Landing page with features, pricing and resources sections
+- Interactive dashboard preview with charts
+- English and Urdu, with right-to-left layout for Urdu (some dashboard text is still in English)
+- Responsive navigation with a mobile menu
+- Animations
 
+## Built with
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+React 19, TypeScript, Vite, Tailwind CSS 4, Motion, Recharts and Lucide icons.
+
+## Run locally
+
+You need Node.js 20 or newer. No API key is required.
+
+```bash
+git clone https://github.com/Abdullah-PyDev/Bizzmerce.git
+cd Bizzmerce
+npm install
+npm run dev
+```
+
+Then open http://localhost:3000.
+
+| Command | What it does |
+| --- | --- |
+| `npm run build` | Creates a production build |
+| `npm run preview` | Serves the production build locally |
+| `npm run lint` | Type-checks the code |
+
+## Future updates
+
+These are planned and not built yet.
+
+**Next**
+- [ ] Save signups from the form
+- [ ] Finish the Urdu translation of the dashboard
+- [ ] Replace placeholder images and links
+- [ ] Split the large components into smaller files
+
+**Later**
+- [ ] User signup and login
+- [ ] Product and inventory management
+- [ ] Order tracking
+- [ ] Sales analytics from real store data
+- [ ] Local payment methods
+- [ ] WhatsApp and Facebook selling
